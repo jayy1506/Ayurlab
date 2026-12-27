@@ -1,4 +1,14 @@
-# Ayurlab - AI-Powered Ayurvedic Virtual Laboratory & Learning Platform 🌿🔬
+# Ayurlab — Ayurvedic Virtual Laboratory
+
+![React](https://img.shields.io/badge/React-3776AB) ![Node.js](https://img.shields.io/badge/Node.js-009688) ![Gemini](https://img.shields.io/badge/Gemini-646CFF)
+
+**BAMS practical simulations and educational AI**
+
+[Practical specification](PRACTICAL_PROCESS_SPEC.md) · [Experiments](README_EXPERIMENTS.md) · [Docs](docs/)
+
+---
+
+> Educational simulation; clinical validity has not been independently established.
 
 [![CI/CD Pipeline](https://github.com/jayy1506/Ayurlab/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/jayy1506/Ayurlab/actions/workflows/ci-cd.yml)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](./package.json)
@@ -380,3 +390,7 @@ The backend provides a public health diagnostic endpoint suitable for container 
 ## 📄 License & Attribution
 
 Ayurlab is open-source academic software licensed under the **ISC License**. Developed for the preservation and digital advancement of Ayurvedic Pharmaceutical Sciences (*Rasashastra & Bhaishajya Kalpana*).
+
+---
+
+Maintained by [Jay Thakre](https://github.com/jayy1506).
